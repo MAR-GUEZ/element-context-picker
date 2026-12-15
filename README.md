@@ -2,6 +2,8 @@
 
 Point at anything on a web page and copy exact DOM context for your AI coding agent.
 
+![Element Context Picker](docs/banner-1280x640.png)
+
 A tiny Chrome/Chromium extension (Manifest V3). Hover an element, see what it is, click it, and paste a precise context block into Claude Code, Cursor, Codex, Zed, or any other agent.
 
 ## Why I built this
@@ -50,7 +52,7 @@ There is no store listing and no build step. The folder is the extension.
 URL: https://example.com/pricing
 Title: Pricing - Example
 Screen: 2560x1440 - available 2560x1400 - DPR 1 - window 1440x900 - viewport 1440x820
-Picker: v0.4.0
+Picker: v0.5.0
 
 ### Element
 Selector: button[data-plan="pro"]

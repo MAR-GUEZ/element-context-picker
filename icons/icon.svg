@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="ecp-title ecp-desc">
+  <title id="ecp-title">Element Context Picker</title>
+  <desc id="ecp-desc">A cursor arrow aimed at the corner of an outlined element box, on a blue rounded-square badge.</desc>
+  <rect width="512" height="512" rx="112" fill="#4c9aff"/>
+  <g transform="translate(256 256) scale(0.92) translate(-256 -256)">
+    <rect x="63.8" y="66" width="232" height="180" rx="24" fill="none" stroke="#10151f" stroke-width="56"/>
+    <path d="M341.8 287.05 L341.8 450.85 L385.9 410.95 L415.3 473.95 L448.9 459.25 L419.5 396.25 L476.2 396.25 Z" fill="#10151f"/>
+  </g>
+</svg>
