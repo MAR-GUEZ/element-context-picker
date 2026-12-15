@@ -303,8 +303,7 @@
     if (al) lines.push("Attributes: " + al);
     lines.push(
       "Box: " + Math.round(r.width) + "x" + Math.round(r.height) +
-      " at (" + Math.round(r.left + window.scrollX) + ", " + Math.round(r.top + window.scrollY) + ")" +
-      " - viewport " + window.innerWidth + "x" + window.innerHeight
+      " at (" + Math.round(r.left + window.scrollX) + ", " + Math.round(r.top + window.scrollY) + ")"
     );
     if (text) lines.push("Text: " + JSON.stringify(text.slice(0, 300)));
     lines.push("Styles: " + stylesOf(el));
@@ -315,11 +314,24 @@
     return lines.join("\n");
   }
 
+  function screenInfo() {
+    const s = window.screen || {};
+    const dpr = window.devicePixelRatio || 1;
+    const parts = [];
+    if (s.width && s.height) parts.push(s.width + "x" + s.height);
+    if (s.availWidth && s.availHeight) parts.push("available " + s.availWidth + "x" + s.availHeight);
+    parts.push("DPR " + (Math.round(dpr * 100) / 100));
+    if (window.outerWidth && window.outerHeight) parts.push("window " + window.outerWidth + "x" + window.outerHeight);
+    parts.push("viewport " + window.innerWidth + "x" + window.innerHeight);
+    return parts.join(" - ");
+  }
+
   function payload(elements) {
     const head = [
       "## Browser element context",
       "URL: " + location.href,
       "Title: " + document.title,
+      "Screen: " + screenInfo(),
       "Picker: v" + VERSION,
       ""
     ].join("\n");

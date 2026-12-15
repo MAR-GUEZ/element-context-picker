@@ -12,6 +12,7 @@ A tiny Chrome/Chromium extension (Manifest V3). Hover an element, see what it is
 ## What it does
 
 - Hover: outline box plus a label with tag, id/classes, and size.
+- Captures the screen resolution, available area, device pixel ratio, window size, and viewport size alongside the element context.
 - Click: copies a structured block with URL, title, best selector, positional fallback, nearest landmark section, DOM path, attributes, box, text, computed styles, and the element's HTML.
 - Shift+click: add more elements and re-copy them as a numbered set.
 - Esc: exit. Toolbar icon or `Alt+Shift+E` (`Option+Shift+E` on macOS) toggles it.
@@ -48,7 +49,8 @@ There is no store listing and no build step. The folder is the extension.
 ## Browser element context
 URL: https://example.com/pricing
 Title: Pricing - Example
-Picker: v0.3.0
+Screen: 2560x1440 - available 2560x1400 - DPR 1 - window 1440x900 - viewport 1440x820
+Picker: v0.4.0
 
 ### Element
 Selector: button[data-plan="pro"]
@@ -57,7 +59,7 @@ Landmark: section[data-pricing] - heading: "Plans that scale with you"
 DOM path: html > body > main > section > div.pricing-grid > div:nth-of-type(2) > button.cta.is-active
 Tag: <button class="cta is-active" data-plan="pro">
 Attributes: data-plan="pro"; type="button"; aria-label="Choose Pro"
-Box: 180x44 at (820, 560) - viewport 1440x900
+Box: 180x44 at (820, 560)
 Text: "Choose Pro"
 Styles: display=inline-flex; position=static; color=rgb(255,255,255); background-color=rgb(20,20,20); ...
 HTML:
